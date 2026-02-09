@@ -1,0 +1,6 @@
+build/
+chainlink_mirror
+*.o
+.vscode/
+.clangd
+.env
